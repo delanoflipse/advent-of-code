@@ -6,7 +6,7 @@ I do this for fun: I've taken little effort in writing test, I do try to re-stru
 In the age of AI, I take this as a small challenge to write as much myself as I can. I try to limit getting help, but I do use it to setup the tooling, and lookup syntax for these new languages.
 
 # Languages used
-Since 2025, I've tried to solve every day with a new language each day.
+Since 2025, I've tried to solve every day with a new language.
 Here is an overview:
 | Year | Day | Language |
 |------|-----|----------|
