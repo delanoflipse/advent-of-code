@@ -1,0 +1,13 @@
+{
+  "name": "AoC Reason",
+  "build": { "dockerfile": "Dockerfile" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ocamllabs.ocaml-platform", "-GitHub.copilot", "-GitHub.copilot-chat"],
+      "settings": {
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false }
+      }
+    }
+  }
+}
