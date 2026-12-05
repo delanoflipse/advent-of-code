@@ -15,7 +15,7 @@ Here is an overview:
 | 2025 | 03 | Python |
 | 2025 | 04 | [CSS](2025/day04-css) |
 | 2025 | 05 | [C](2025/day05-c) |
-| 2025 | 06 | [Excel](2025/day06-excell) |
+| 2025 | 06 | [Excel](2025/day06-excel) |
 | 2025 | 07 | [Go](2025/day07-golang) |
 | 2025 | 08 | [Rust](2025/day08-rust) |
 | 2025 | 09 | [Fortran](2025/day09-fortran) |
