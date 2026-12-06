@@ -1,0 +1,4 @@
+{
+  "chat.disableAIFeatures": false,
+  "github.copilot.enable": { "*": false }
+}

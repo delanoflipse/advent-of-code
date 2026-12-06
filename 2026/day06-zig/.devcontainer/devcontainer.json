@@ -1,0 +1,14 @@
+{
+  "name": "AoC Zig",
+  "build": { "dockerfile": "Dockerfile" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ziglang.vscode-zig", "-GitHub.copilot", "-GitHub.copilot-chat"],
+      "settings": {
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "zig.path": "zig"
+      }
+    }
+  }
+}

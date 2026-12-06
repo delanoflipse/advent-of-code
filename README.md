@@ -26,6 +26,7 @@ Here is an overview:
 | 2026 | 03 | [HolyC](2026/day03-holy-c) |
 | 2026 | 04 | [Perl](2026/day04-perl) |
 | 2026 | 05 | [ReasonML](2026/day05-reasonml) |
+| 2026 | 06 | [Zig](2026/day06-zig) |
 
 # Options left
 Languages I haven't used yet:
@@ -34,7 +35,7 @@ Languages I haven't used yet:
 |----------|-----------|
 | Mainstream | C#, C++, Kotlin, Swift, PHP, Ruby, Dart |
 | Functional | OCaml, F#, Elixir, Erlang, Clojure, Elm, Racket, Common Lisp |
-| Systems | Zig, Nim, Odin, D, Ada, Assembly |
+| Systems | Nim, Odin, D, Ada, Assembly |
 | Scientific | Julia, R, MATLAB/Octave, APL |
 | Scripting | Lua, PowerShell, Awk, Tcl |
 | Oldschool | COBOL, Pascal, BASIC, Prolog, Smalltalk |
