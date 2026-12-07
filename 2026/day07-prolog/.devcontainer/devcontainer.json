@@ -1,0 +1,14 @@
+{
+  "name": "AoC Prolog",
+  "build": { "dockerfile": "Dockerfile" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["arthwang.vsc-prolog", "-GitHub.copilot", "-GitHub.copilot-chat"],
+      "settings": {
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "prolog.executablePath": "/usr/bin/swipl"
+      }
+    }
+  }
+}

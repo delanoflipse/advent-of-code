@@ -27,6 +27,7 @@ Here is an overview:
 | 2026 | 04 | [Perl](2026/day04-perl) |
 | 2026 | 05 | [ReasonML](2026/day05-reasonml) |
 | 2026 | 06 | [Zig](2026/day06-zig) |
+| 2026 | 07 | [Prolog](2026/day07-prolog) |
 
 # Options left
 Languages I haven't used yet:
@@ -38,5 +39,5 @@ Languages I haven't used yet:
 | Systems | Nim, Odin, D, Ada, Assembly |
 | Scientific | Julia, R, MATLAB/Octave, APL |
 | Scripting | Lua, PowerShell, Awk, Tcl |
-| Oldschool | COBOL, Pascal, BASIC, Prolog, Smalltalk |
+| Oldschool | COBOL, Pascal, BASIC, Smalltalk |
 | Proof assistants | Lean, Coq, Agda |
