@@ -1,0 +1,17 @@
+{
+  "name": "AoC Swift",
+  "build": { "dockerfile": "Dockerfile" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["swiftlang.swift-vscode", "-GitHub.copilot", "-GitHub.copilot-chat"],
+      "settings": {
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "[swift]": {
+          "editor.defaultFormatter": "swiftlang.swift-vscode",
+          "editor.formatOnSave": true
+        }
+      }
+    }
+  }
+}

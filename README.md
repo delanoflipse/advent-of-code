@@ -28,13 +28,14 @@ Here is an overview:
 | 2026 | 05 | [ReasonML](2026/day05-reasonml) |
 | 2026 | 06 | [Zig](2026/day06-zig) |
 | 2026 | 07 | [Prolog](2026/day07-prolog) |
+| 2026 | 09 | [Swift](2026/day09-swift) |
 
 # Options left
 Languages I haven't used yet:
 
 | Category | Languages |
 |----------|-----------|
-| Mainstream | C#, C++, Kotlin, Swift, PHP, Ruby, Dart |
+| Mainstream | C#, C++, Kotlin, PHP, Ruby, Dart |
 | Functional | OCaml, F#, Elixir, Erlang, Clojure, Elm, Racket, Common Lisp |
 | Systems | Nim, Odin, D, Ada, Assembly |
 | Scientific | Julia, R, MATLAB/Octave, APL |
