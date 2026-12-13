@@ -1,0 +1,17 @@
+{
+  "name": "AoC Julia",
+  "build": { "dockerfile": "Dockerfile" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["julialang.language-julia", "-GitHub.copilot", "-GitHub.copilot-chat"],
+      "settings": {
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "[julia]": {
+          "editor.defaultFormatter": "julialang.language-julia",
+          "editor.formatOnSave": true
+        }
+      }
+    }
+  }
+}

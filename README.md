@@ -29,6 +29,7 @@ Here is an overview:
 | 2026 | 06 | [Zig](2026/day06-zig) |
 | 2026 | 07 | [Prolog](2026/day07-prolog) |
 | 2026 | 09 | [Swift](2026/day09-swift) |
+| 2026 | 10 | [Julia](2026/day10-julia) |
 
 # Options left
 Languages I haven't used yet:
@@ -36,9 +37,9 @@ Languages I haven't used yet:
 | Category | Languages |
 |----------|-----------|
 | Mainstream | C#, C++, Kotlin, PHP, Ruby, Dart |
-| Functional | OCaml, F#, Elixir, Erlang, Clojure, Elm, Racket, Common Lisp |
+| Functional | OCaml, F#, Elixir, Erlang, Clojure, Elm, Common Lisp |
 | Systems | Nim, Odin, D, Ada, Assembly |
-| Scientific | Julia, R, MATLAB/Octave, APL |
+| Scientific | R, MATLAB/Octave, APL |
 | Scripting | Lua, PowerShell, Awk, Tcl |
 | Oldschool | COBOL, Pascal, BASIC, Smalltalk |
 | Proof assistants | Lean, Coq, Agda |
