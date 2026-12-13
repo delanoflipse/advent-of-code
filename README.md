@@ -30,6 +30,7 @@ Here is an overview:
 | 2026 | 07 | [Prolog](2026/day07-prolog) |
 | 2026 | 09 | [Swift](2026/day09-swift) |
 | 2026 | 10 | [Julia](2026/day10-julia) |
+| 2026 | 11 | [Racket](2026/day11-racket) |
 
 # Options left
 Languages I haven't used yet:

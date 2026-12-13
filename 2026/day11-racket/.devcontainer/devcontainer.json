@@ -1,0 +1,17 @@
+{
+  "name": "AoC Racket",
+  "build": { "dockerfile": "Dockerfile" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["evzen-wybitul.magic-racket", "-GitHub.copilot", "-GitHub.copilot-chat"],
+      "settings": {
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "[racket]": {
+          "editor.defaultFormatter": "evzen-wybitul.magic-racket",
+          "editor.formatOnSave": true
+        }
+      }
+    }
+  }
+}
